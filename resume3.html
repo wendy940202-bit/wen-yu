@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>張文瑜 個人履歷 (無照片)</title>
+    <!-- 使用 Tailwind CSS 加速開發 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 使用 Inter 字體 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f4f9;
+        }
+        .section-title {
+            position: relative;
+            padding-left: 20px;
+        }
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 8px;
+            height: 100%;
+            background-color: #7b4397; /* 紫色強調色 */
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4 md:p-8">
+
+    <div class="bg-white max-w-4xl w-full mx-auto shadow-xl rounded-2xl p-6 md:p-10 lg:p-12 border-4 border-purple-200">
+        <!-- 履歷頭部 -->
+        <header class="text-center pb-6 border-b-2 border-purple-300 mb-6">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-purple-800 tracking-tight">張文瑜</h1>
+            <div class="flex flex-wrap justify-center gap-2 mt-2">
+                <span class="bg-purple-100 text-purple-800 text-sm font-medium px-4 py-1 rounded-full shadow-md hover:scale-105 transition-transform duration-200">認真負責</span>
+                <span class="bg-purple-100 text-purple-800 text-sm font-medium px-4 py-1 rounded-full shadow-md hover:scale-105 transition-transform duration-200">積極</span>
+                <span class="bg-purple-100 text-purple-800 text-sm font-medium px-4 py-1 rounded-full shadow-md hover:scale-105 transition-transform duration-200">學習力強</span>
+            </div>
+        </header>
+
+        <!-- 個人資料 -->
+        <section class="mb-8">
+            <h2 class="section-title text-2xl font-bold text-purple-700 mb-4">個人資料</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-700">
+                <div class="bg-purple-50 p-4 rounded-xl flex items-center shadow-sm">
+                    <span class="font-semibold text-purple-900 w-24">英文姓名:</span>
+                    <span>Chang Wen Yu</span>
+                </div>
+                <div class="bg-purple-50 p-4 rounded-xl flex items-center shadow-sm">
+                    <span class="font-semibold text-purple-900 w-24">性別:</span>
+                    <span>女</span>
+                </div>
+                <div class="bg-purple-50 p-4 rounded-xl flex items-center shadow-sm">
+                    <span class="font-semibold text-purple-900 w-24">手機:</span>
+                    <span>0919-295-423</span>
+                </div>
+                <div class="bg-purple-50 p-4 rounded-xl flex items-center shadow-sm">
+                    <span class="font-semibold text-purple-900 w-24">E-mail:</span>
+                    <span>wendy940202@gmail.com</span>
+                </div>
+                <div class="bg-purple-50 p-4 rounded-xl flex items-center col-span-1 md:col-span-2 shadow-sm">
+                    <span class="font-semibold text-purple-900 w-24">居住地:</span>
+                    <span>台北市內湖區</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 學歷 -->
+        <section class="mb-8">
+            <h2 class="section-title text-2xl font-bold text-purple-700 mb-4">學歷</h2>
+            <div class="bg-purple-100 p-6 rounded-2xl shadow-inner border border-purple-200">
+                <p class="text-lg font-semibold text-purple-800">國立宜蘭大學</p>
+                <p class="text-base text-gray-700">生物技術與動物科學系碩士畢業</p>
+                <p class="text-sm text-gray-500 mt-1">2021/2 - 2022/8</p>
+            </div>
+            <div class="bg-purple-100 p-6 rounded-2xl shadow-inner mt-4 border border-purple-200">
+                <p class="text-lg font-semibold text-purple-800">國立宜蘭大學</p>
+                <p class="text-base text-gray-700">生物技術與動物科學系學士畢業</p>
+                <p class="text-sm text-gray-500 mt-1">2017/9 - 2021/1</p>
+            </div>
+        </section>
+
+        <!-- 工作經驗 -->
+        <section class="mb-8">
+            <h2 class="section-title text-2xl font-bold text-purple-700 mb-4">工作經驗</h2>
+            <div class="space-y-6">
+                <!-- 藥華醫藥股份有限公司 -->
+                <div class="bg-purple-100 p-6 rounded-2xl shadow-inner border border-purple-200">
+                    <p class="text-lg font-bold text-purple-800">細胞工程 副研究員</p>
+                    <p class="text-base text-gray-700">藥華醫藥股份有限公司</p>
+                    <p class="text-sm text-gray-500 mt-1">2025/3 - 至今</p>
+                    <ul class="list-disc list-inside text-gray-700 mt-2 space-y-1">
+                        <li>負責CAR-T製程、細胞製程優化</li>
+                        <li>GTP 文件撰寫</li>
+                        <li>物料和儀器設備管理</li>
+                    </ul>
+                </div>
+                <!-- 向榮生醫科技 -->
+                <div class="bg-purple-100 p-6 rounded-2xl shadow-inner border border-purple-200">
+                    <p class="text-lg font-bold text-purple-800">製程工程師</p>
+                    <p class="text-base text-gray-700">向榮生醫科技股份有限公司</p>
+                    <p class="text-sm text-gray-500 mt-1">2023/7 - 2025/2</p>
+                    <p class="text-gray-700 mt-2">主要負責培養脂肪間質幹細胞，收集細胞上清液作為化妝品原料。同時負責外泌體純化、凍乾、包裝等後續製程。</p>
+                </div>
+                <!-- 台北醫學大學 -->
+                <div class="bg-purple-100 p-6 rounded-2xl shadow-inner border border-purple-200">
+                    <p class="text-lg font-bold text-purple-800">研究助理</p>
+                    <p class="text-base text-gray-700">台北醫學大學</p>
+                    <p class="text-sm text-gray-500 mt-1">2022/9 - 2023/7</p>
+                    <ul class="list-disc list-inside text-gray-700 mt-2 space-y-1">
+                        <li>操作分生、細胞與動物實驗</li>
+                        <li>協助修改論文內容</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 專長 -->
+        <section class="mb-8">
+            <h2 class="section-title text-2xl font-bold text-purple-700 mb-4">專長</h2>
+            <div class="space-y-6">
+                <!-- 分子生物技術 -->
+                <div class="bg-purple-50 p-4 rounded-xl shadow-md border border-purple-200">
+                    <div class="flex items-center gap-2 mb-2">
+                        <h3 class="font-bold text-lg text-purple-800">分子生物技術</h3>
+                        <span class="bg-purple-200 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">實驗室設備操作</span>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>萃取DNA和RNA、跑DNA電泳</li>
+                        <li>RT-QPCR技術、操作ELISA</li>
+                        <li>Flow cytometry、Western blot</li>
+                    </ul>
+                </div>
+                <!-- 組織切片 -->
+                <div class="bg-purple-50 p-4 rounded-xl shadow-md border border-purple-200">
+                    <div class="flex items-center gap-2 mb-2">
+                        <h3 class="font-bold text-lg text-purple-800">組織切片</h3>
+                    </div>
+                    <p class="text-gray-700">會操作肉雞腸道分切、脫水、包埋、染色和絨毛高度及隱窩深度的計算。</p>
+                </div>
+                <!-- 高效液相色譜法（HPLC) -->
+                <div class="bg-purple-50 p-4 rounded-xl shadow-md border border-purple-200">
+                    <div class="flex items-center gap-2 mb-2">
+                        <h3 class="font-bold text-lg text-purple-800">高效液相色譜法（HPLC)</h3>
+                        <span class="bg-purple-200 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">化學檢測儀器操作</span>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>分析芽孢桿菌內的抗菌胜肽-surfactin</li>
+                        <li>分析禾穀鐮刀菌產生的嘔吐毒素</li>
+                    </ul>
+                </div>
+                <!-- 閱讀和分析報告 -->
+                <div class="bg-purple-50 p-4 rounded-xl shadow-md border border-purple-200">
+                    <div class="flex items-center gap-2 mb-2">
+                        <h3 class="font-bold text-lg text-purple-800">閱讀和分析報告</h3>
+                        <span class="bg-purple-200 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">撰寫研究報告與論文</span>
+                    </div>
+                    <p class="text-gray-700">閱讀實驗相關期刊或論文，尋找資料並分析，製作成簡報或檔案。</p>
+                </div>
+                <!-- 幹細胞和CAR-T製程 -->
+                <div class="bg-purple-50 p-4 rounded-xl shadow-md border border-purple-200">
+                    <div class="flex flex-wrap items-center gap-2 mb-2">
+                        <h3 class="font-bold text-lg text-purple-800">幹細胞和CAR-T製程</h3>
+                        <span class="bg-purple-200 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">標準作業流程規劃</span>
+                        <span class="bg-purple-200 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">實驗室設備操作</span>
+                        <span class="bg-purple-200 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">產品生產製程規劃及工時估算</span>
+                        <span class="bg-purple-200 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">化學實驗室管理</span>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>利用平盤和生物反應器培養脂肪幹細胞，並生產細胞上清液，做為化妝品原料或進一步純化。</li>
+                        <li>利用培養袋培養T 細胞，經過轉導和活化後，生產自體CAR-T。</li>
+                    </ul>
+                </div>
+                <!-- 化妝品製程 -->
+                <div class="bg-purple-50 p-4 rounded-xl shadow-md border border-purple-200">
+                    <div class="flex items-center gap-2 mb-2">
+                        <h3 class="font-bold text-lg text-purple-800">化妝品製程</h3>
+                        <span class="bg-purple-200 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">標準作業流程規劃</span>
+                    </div>
+                    <p class="text-gray-700">將幹細胞分泌物調配並凍乾成化妝品。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 專案成就 -->
+        <section class="mb-8">
+            <h2 class="section-title text-2xl font-bold text-purple-700 mb-4">專案成就</h2>
+            <div class="space-y-4">
+                <div class="bg-purple-50 p-4 rounded-xl shadow-sm border border-purple-200">
+                    <h3 class="font-bold text-lg text-purple-800">平面與Bello Cell 細胞培養生產conditioned medium之差異性評估</h3>
+                    <ul class="list-disc list-inside text-gray-700 mt-1">
+                        <li>相同體積下，直接在平盤培養可產生更多Exosome。</li>
+                        <li>大量生產conditioned medium時，Bello為最佳選擇。</li>
+                    </ul>
+                </div>
+                <div class="bg-purple-50 p-4 rounded-xl shadow-sm border border-purple-200">
+                    <h3 class="font-bold text-lg text-purple-800">Tidecell 量產測試</h3>
+                    <p class="text-gray-700">提升目前conditioned medium 10倍的產量。</p>
+                </div>
+                <div class="bg-purple-50 p-4 rounded-xl shadow-sm border border-purple-200">
+                    <h3 class="font-bold text-lg text-purple-800">利用TFF純化幹細胞分泌物</h3>
+                    <p class="text-gray-700">使conditioned medium內的Exosome含量濃縮10倍。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 自傳 -->
+        <section>
+            <h2 class="section-title text-2xl font-bold text-purple-700 mb-4">自傳</h2>
+            <div class="bg-purple-100 p-6 rounded-2xl shadow-inner space-y-4 text-gray-700 leading-relaxed border border-purple-200">
+                <p>我是張文瑜，畢業於國立宜蘭大學生物科技與動物科學系碩士班。在學期間，透過多元的實習經驗，我接觸了多樣化的動物種類與飼養環境，累積了豐富的實務經驗。從大學二年級起，我便投入學術研究，並在大四時開始帶領學弟妹進行動物實驗，這段經歷不僅強化了我的團隊合作與溝通能力，更培養了我的領導才能。</p>
+                <p>在碩士階段，我深入研究並發表了關於飼料添加物對於肉雞影響的學術論文，榮獲中國畜牧協會營養組新人獎的肯定。</p>
+                <p>畢業後，我在台北醫學大學從事中草藥對於糖尿病與癌症相關的研究。之後，我加入了向榮生技，主要負責使用生物反應器培養脂肪幹細胞，並生產細胞上清液作為化妝品原料，同時參與外泌體純化及凍乾技術的優化工作。</p>
+                <p>因對細胞治療領域具高度興趣，積極加入藥華醫藥細胞治療部門製程組，負責CAR-T細胞製程操作與流程優化，同時執行GTP相關文件管理，確保生產流程符合法規與品質要求。</p>
+                <hr class="border-purple-300 my-4">
+                <!-- 英文自傳 -->
+                <p class="text-sm leading-snug">
+                    I am Wen-Yu Chang, a graduate of the Master's Program in Biotechnology and Animal Science at National Ilan University. During my undergraduate years, I was fortunate to intern at various locations, including deer farms, pig farms, and leisure farms. These experiences allowed me to interact with diverse animal species and rearing environments, enabling me to accumulate substantial practical experience.
+                </p>
+                <p class="text-sm leading-snug">
+                    Starting in my sophomore year, I joined a laboratory to conduct academic research and completed two small research projects. In my senior year, I began leading junior students in conducting animal experiments. This experience not only enhanced my teamwork and communication skills but also fostered my leadership abilities.
+                </p>
+                <p class="text-sm leading-snug">
+                    During my master's studies, I conducted in-depth research and published an academic paper on the effects of feed additives: probiotics and essential oils on broilers. This work earned me the Newcomer Award from the Nutrition Division of the Chinese Society of Animal Science.
+                </p>
+                <p class="text-sm leading-snug">
+                    After earning my master's degree, I joined Taipei Medical University to conduct cancer-related research, focusing on the effects of herbal extracts on diabetic mice and cancer cells. This role further honed my goal-oriented work skills through collaboration with a team.
+                </p>
+                <p class="text-sm leading-snug">
+                    Subsequently, I joined Unicocell Biotechnology, where I was responsible for cultivating adipose-derived stem cells using bioreactors and producing cell culture supernatant as a raw material for cosmetics. My responsibilities also included subsequent freeze-drying, packaging, and shipment. Additionally, I participated in exosome purification and the development of large-scale bioreactors.
+                </p>
+                <p class="text-sm leading-snug">
+                    Motivated by a strong interest in cell therapy, I joined the Process Development team in the Cell Therapy Department at PharmaEssentia. My responsibilities included executing CAR-T cell manufacturing processes, participating in process optimization projects, and contributing to the improvement of manufacturing protocols. In addition, I was involved in GTP-compliant documentation and managed material storage and logistics to ensure regulatory compliance and operational efficiency.
+                </p>
+                <p class="text-sm leading-snug">
+                    I am confident that my academic background, practical experience, and exceptional teamwork and communication skills will enable me to make a positive contribution to your team. I look forward to joining your company and creating greater value together.
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
